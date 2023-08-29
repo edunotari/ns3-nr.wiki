@@ -10,7 +10,7 @@ https://groups.google.com/g/5g-lena-users/
 https://ns3simulation.com/evalvid-ns3/
 
 ## Papers
-## Video Traffic
+### Video Traffic
 #### Performance Study of Channel-QoS Aware Scheduler in LTE Downlink Using NS3
 http://personales.upv.es/thinkmind/dl/conferences/emerging/emerging_2015/emerging_2015_3_10_50024.pdf
 
