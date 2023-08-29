@@ -1,6 +1,6 @@
 # NS3-NR
 ## Groups
-https://groups.google.com/g/ns-3-users/
+https://groups.google.com/g/ns-3-users/<br>
 https://groups.google.com/g/5g-lena-users/
 
 ## Release 3.39
