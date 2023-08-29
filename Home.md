@@ -1,7 +1,7 @@
 # NS3-NR
 ## Groups
-https://groups.google.com/g/ns-3-users/<br>
-https://groups.google.com/g/5g-lena-users/
+* https://groups.google.com/g/ns-3-users/
+* https://groups.google.com/g/5g-lena-users/
 
 ## Release 3.39
 [https://www.nsnam.org/docs/release/3.39/](https://www.nsnam.org/docs/release/3.39/)
@@ -9,9 +9,9 @@ https://groups.google.com/g/5g-lena-users/
 ## NR LENA 5G
 https://cttc-lena.gitlab.io/nr/html/
 
-###Tutorial
-https://vimeo.com/725392775
-https://vimeo.com/725420117
+### Tutorial
+* https://vimeo.com/725392775
+* https://vimeo.com/725420117
 
 
 
