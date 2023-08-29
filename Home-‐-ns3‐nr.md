@@ -6,6 +6,15 @@ https://groups.google.com/g/5g-lena-users/
 ## Release 3.39
 [https://www.nsnam.org/docs/release/3.39/](https://www.nsnam.org/docs/release/3.39/)
 
+## NR LENA 5G
+https://cttc-lena.gitlab.io/nr/html/
+
+###Tutorial
+https://vimeo.com/725392775
+https://vimeo.com/725420117
+
+
+
 ## EvalVid
 https://ns3simulation.com/evalvid-ns3/
 
