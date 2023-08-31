@@ -12,6 +12,7 @@ https://cttc-lena.gitlab.io/nr/html/
 ### Tutorial
 * https://vimeo.com/725392775
 * https://vimeo.com/725420117
+* https://www.nsnam.org/tutorials/tutorials/tutorials/consortium22/WNS3-2022-NR-Tutorial-Biljana-Bojovic.pdf
 
 
 
